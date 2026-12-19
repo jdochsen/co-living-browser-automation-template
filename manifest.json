@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Co-Living Browser Automation Template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prepare TurboTenant and PadSplit outreach in Google Voice.",
   "permissions": [
     "scripting",
@@ -54,3 +54,4 @@
     "128": "icons/house-128.png"
   }
 }
+
