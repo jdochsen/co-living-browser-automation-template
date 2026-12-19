@@ -48,7 +48,7 @@ function selectDefaultTemplate() {
 
 async function fillVoice(phone, message) {
   const recipientSelector = 'input[aria-label="Type a name or phone number"]';
-  const messageSelector = 'textarea[placeholder="Type a message"]';
+  const messageSelector = 'textarea[aria-label="Text message"], textarea[placeholder="Text message"], textarea[placeholder="Type a message"]';
   const visible = selector => Array.from(document.querySelectorAll(selector))
     .filter(element => element.getClientRects().length > 0);
 
@@ -375,6 +375,7 @@ form.addEventListener("submit", async event => {
     voiceButton.disabled = false;
   }
 });
+
 
 
 
