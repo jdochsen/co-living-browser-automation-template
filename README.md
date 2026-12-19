@@ -1,6 +1,6 @@
 # Co-Living Browser Automation Template
 
-Version 1.0.0
+Version 1.0.1
 
 1. Extract the ZIP.
 2. Open chrome://extensions in Chrome and enable Developer mode.
