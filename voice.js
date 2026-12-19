@@ -24,7 +24,7 @@
       .filter(element => element.getClientRects().length);
     let started = false;
     for (let attempt = 0; attempt < 200; attempt += 1) {
-      const drafts = visible('textarea[placeholder="Type a message"]');
+      const drafts = visible('textarea[aria-label="Text message"], textarea[placeholder="Text message"], textarea[placeholder="Type a message"]');
       const recipients = visible('input[aria-label="Type a name or phone number"]');
       if (drafts.some(field => field.value)) return "A message draft is open. Start a blank new message and click Use in Google Voice again.";
       if (recipients.length === 1 && drafts.length === 1) {
@@ -71,3 +71,4 @@
   });
   prepare();
 })();
+
